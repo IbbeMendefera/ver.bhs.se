@@ -253,8 +253,8 @@ export const RentalPricing = {
     {
       period: "Självriskreducering",
       plan: null,
-      car: "100 kr",
-      van: "140 kr"
+      car: "130 kr",
+      van: "165 kr"
     }
   ],
   footerText: "Alla priser är inklusive moms. Självrisk 4000 kr."
